@@ -1,0 +1,305 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    text-decoration:none;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+    overflow-x:hidden;
+    line-height:1.6;
+}
+
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:black;
+    padding:10px 20px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo img{
+    width:50px;
+    height:50px;
+    border-radius:12px;
+}
+
+.logo h4{
+    color:white;
+    font-size:22px;
+}
+
+.links{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.links a{
+    color:white;
+    transition:0.3s;
+}
+
+.links a:hover{
+    color:#8ddf9f;
+}
+
+.dropdown{
+    position:relative;
+}
+
+.dropdownnav{
+    background:none;
+    border:none;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.dropdown-content{
+    position:absolute;
+    top:100%;
+    left:0;
+    background:#111;
+    min-width:220px;
+    border-radius:15px;
+    display:none;
+    flex-direction:column;
+    padding:10px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+.dropdown-content a{
+    padding:12px;
+    border-radius:10px;
+}
+
+.dropdown-content a:hover{
+    background:#222;
+}
+
+.dropdown:hover .dropdown-content{
+    display:flex;
+}
+
+#menu-btn{
+    display:none;
+}
+
+.hamburger{
+    display:none;
+    flex-direction:column;
+    gap:5px;
+    cursor:pointer;
+}
+
+.hamburger span{
+    width:28px;
+    height:3px;
+    background:white;
+    border-radius:10px;
+}
+
+.card1{
+    margin:40px;
+    padding:40px;
+    background:black;
+    border-radius:40px;
+    display:flex;
+    align-items:center;
+    gap:40px;
+    color:white;
+}
+
+.card1 img{
+    width:400px;
+    border-radius:30px;
+}
+
+.text_{
+    flex:1;
+}
+
+.text_ h1{
+    font-size:45px;
+}
+
+.text_ p{
+    line-height:1.8;
+    font-size:18px;
+}
+
+
+.btn{
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    background:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+}
+
+.btn a{
+    text-decoration:none;
+    color:black;
+}
+
+
+.site-footer{
+    background:#0b0b0b;
+    padding:50px 70px 25px;
+}
+
+.footer-top-section{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:40px;
+    padding-bottom:40px;
+    border-bottom:1px solid rgba(255,255,255,0.15);
+}
+
+.footer-box{
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+}
+
+.footer-logo-section{
+    max-width:280px;
+}
+
+.footer-box img{
+    width:80px;
+    height:80px;
+    border-radius:18px;
+}
+
+.footer-box h2,
+.footer-box h3{
+    color:white;
+}
+
+.footer-box p,
+.footer-box a{
+    color:#bdbdbd;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.footer-box a:hover{
+    transform:translateX(5px);
+    color:#ffffff;
+}
+
+.footer-subscribe{
+    display:flex;
+    gap:10px;
+    margin-top:10px;
+}
+
+.footer-subscribe input{
+    padding:12px;
+    border:none;
+    border-radius:12px;
+}
+
+.footer-subscribe button{
+    padding:12px 18px;
+    border:none;
+    background:#72c488;
+    border-radius:12px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.footer-subscribe button:hover{
+    transform:scale(1.05);
+}
+
+.footer-bottom-section{
+    display:flex;
+    justify-content:space-between;
+    padding-top:25px;
+    flex-wrap:wrap;
+}
+
+.footer-bottom-section p{
+    color:#bdbdbd;
+    margin-left: 450px;
+}
+
+.footer-socials{
+    display:flex;
+    gap:18px;
+}
+
+.footer-socials a{
+    color:#d6d6d6;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.footer-socials a:hover{
+    opacity:0.7;
+}
+
+
+@media(max-width:768px){
+
+    .hamburger{
+        display:flex;
+    }
+
+    .links{
+        position:absolute;
+        top:70px;
+        left:0;
+        width:100%;
+        background:black;
+        flex-direction:column;
+        align-items:flex-start;
+        padding:20px;
+        display:none;
+    }
+
+    #menu-btn:checked ~ .links{
+        display:flex;
+    }
+
+    .dropdown{
+        width:100%;
+    }
+
+    .dropdown-content{
+        position:static;
+        width:100%;
+        margin-top:10px;
+    }
+    .card1{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .card1 img{
+        width:100%;
+    }
+}
+
